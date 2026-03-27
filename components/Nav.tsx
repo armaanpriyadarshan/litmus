@@ -15,7 +15,7 @@ export default async function Nav() {
               Litmus
             </span>
           </Link>
-          <span className="hidden sm:inline text-sm text-gray-500">
+          <span className="hidden sm:inline text-sm text-gray-500 italic">
             A living catalog of LLM failures
           </span>
         </div>
