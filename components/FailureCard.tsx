@@ -6,7 +6,7 @@ import { formatRelativeTime } from "@/lib/utils";
 export default function FailureCard({ failure }: { failure: Failure }) {
   return (
     <Link href={`/failure/${failure.id}`}>
-      <div className="group rounded-xl border border-white/5 bg-[#111] hover:bg-[#161616] hover:border-white/10 transition-all p-5 space-y-3">
+      <div className="group rounded-xl border border-white/5 bg-[#111] hover:bg-[#161616] hover:border-white/10 transition-all duration-200 p-5 space-y-3 cursor-pointer">
         {/* Header row */}
         <div className="flex flex-wrap items-center gap-2">
           <ModelBadge model={failure.model} />
