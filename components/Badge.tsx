@@ -33,7 +33,7 @@ export function VerificationBadge({ status }: { status: string }) {
 export function SeverityDot({ severity }: { severity: Severity }) {
   const color = SEVERITY_COLORS[severity];
   return (
-    <span className="inline-flex items-center gap-1.5 text-xs text-gray-400">
+    <span className="inline-flex items-center gap-1.5 text-xs text-gray-400 capitalize">
       <span className={`w-2 h-2 rounded-full ${color}`} />
       {severity}
     </span>
