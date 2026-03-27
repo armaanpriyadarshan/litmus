@@ -49,10 +49,10 @@ export default async function HomePage({ searchParams }: PageProps) {
           ))}
         </div>
       ) : (
-        <div className="text-center py-20 space-y-4">
-          <div className="text-4xl opacity-20">0</div>
+        <div className="text-center py-24 space-y-4">
+          <div className="text-5xl opacity-10 font-mono">0</div>
           <p className="text-gray-500 text-sm">
-            No failures found. Be the first to submit one.
+            No failures found matching your filters.
           </p>
         </div>
       )}
