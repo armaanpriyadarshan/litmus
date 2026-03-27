@@ -16,7 +16,7 @@ export default function CopyLinkButton() {
       onClick={handleCopy}
       className="px-4 py-2 rounded-lg bg-white/5 text-gray-400 hover:bg-white/10 hover:text-gray-200 transition-all text-sm font-medium border border-white/5"
     >
-      {copied ? "Link Copied!" : "Copy Link"}
+      {copied ? "Copied to clipboard!" : "Copy Permalink"}
     </button>
   );
 }
