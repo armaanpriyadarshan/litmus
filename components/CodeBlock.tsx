@@ -45,7 +45,7 @@ export default function CodeBlock({ content, variant = "default", label }: CodeB
         >
           {copied ? "Copied!" : "Copy"}
         </button>
-        <pre className="p-4 overflow-x-auto text-sm font-mono text-gray-300 whitespace-pre-wrap break-words">
+        <pre className="p-4 overflow-x-auto text-sm font-mono text-gray-300 whitespace-pre-wrap break-words leading-relaxed">
           {content}
         </pre>
       </div>
