@@ -20,7 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: "Litmus — A Living Catalog of LLM Failures",
-  description: "Submit and browse verified LLM and AI agent failures.",
+  description: "Submit and browse verified LLM and AI agent failures. Community-driven, proof-required.",
 };
 
 export default function RootLayout({
