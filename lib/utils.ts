@@ -3,7 +3,8 @@ export function formatRelativeTime(dateString: string): string {
   const then = new Date(dateString).getTime();
   const seconds = Math.floor((now - then) / 1000);
 
-  if (seconds < 60) return "just now";
+  if (seconds < 10) return "just now";
+  if (seconds < 60) return `${seconds}s ago`;
   const minutes = Math.floor(seconds / 60);
   if (minutes < 60) return `${minutes}m ago`;
   const hours = Math.floor(minutes / 60);
