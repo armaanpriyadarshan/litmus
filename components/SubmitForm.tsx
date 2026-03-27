@@ -381,7 +381,7 @@ export default function SubmitForm() {
         disabled={submitting}
         className="w-full py-3 rounded-lg bg-amber-500 hover:bg-amber-400 disabled:bg-amber-500/50 text-black font-semibold text-sm transition-colors"
       >
-        {submitting ? "Submitting..." : "Submit Failure"}
+        {submitting ? "Submitting..." : "Submit Failure Report"}
       </button>
     </form>
   );
