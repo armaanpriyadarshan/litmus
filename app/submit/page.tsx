@@ -10,7 +10,7 @@ export default function SubmitPage() {
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
       <div className="mb-8">
         <h1 className="text-2xl font-bold text-white">Submit a Failure</h1>
-        <p className="text-sm text-gray-500 mt-1">
+        <p className="text-sm text-gray-500 mt-2">
           Document an LLM failure with proof so others can learn from it.
         </p>
       </div>
